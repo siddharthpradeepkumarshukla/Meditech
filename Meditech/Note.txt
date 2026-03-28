@@ -1,0 +1,1 @@
+Meditech is using a free API of google gemini 2.5 it is rumoured that google will soon abandone this model Hence you may encounter errors like 404, and also since the API is free tier then you can also get 429 or 503 error.These error does not indicate bad code.

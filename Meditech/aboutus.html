@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Meditech AI</title>
+    <style>
+        :root {
+            --pulse-color: #2ecc71; 
+            --bg-dark: #020617;
+            --card-bg: rgba(15, 23, 42, 0.8);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--bg-dark);
+            background-image: 
+                linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+            color: #ffffff;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+        #navbar {
+            position: fixed;
+            top: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 1000px;
+            height: 80px;
+            border-radius: 20px; 
+            display: flex;
+            align-items: center;
+            padding: 0 40px;
+            z-index: 1000;
+            background: rgba(15, 23, 42, 0.9);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            box-sizing: border-box;
+        }
+
+        .nav-container {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .logo-wrapper { position: relative; display: flex; align-items: center; }
+        .logo-text { font-weight: 900; color: white; font-size: 26px; letter-spacing: 1px; position: relative; z-index: 10; }
+        
+        .pulse-svg { 
+            position: absolute; 
+            left: -15px; 
+            top: 50%;
+            transform: translateY(-50%);
+            width: 180px; 
+            height: 70px; 
+            z-index: 5; 
+            pointer-events: none;
+        }
+        .pulse-line { 
+            fill: none; stroke: var(--pulse-color); stroke-width: 5; 
+            filter: drop-shadow(0 0 8px var(--pulse-color)); 
+            stroke-dasharray: 500; stroke-dashoffset: 500; 
+            animation: pulse-flow 2s infinite linear; 
+        }
+        @keyframes pulse-flow { to { stroke-dashoffset: -500; } }
+        .nav-links { list-style: none; display: flex; gap: 15px; margin: 0; padding: 0; }
+        .nav-links li { position: relative; }
+        .nav-links a { 
+            text-decoration: none; color: white; font-weight: 700; font-size: 13px; 
+            text-transform: uppercase; letter-spacing: 1px; padding: 12px 20px; display: block;
+            position: relative; z-index: 20;
+        }
+
+        .draw-box { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 15; }
+        .draw-box rect {
+            fill: transparent; stroke: var(--pulse-color); stroke-width: 3;
+            stroke-dasharray: 400; stroke-dashoffset: 400;
+            transition: stroke-dashoffset 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .nav-links a:hover + .draw-box rect { 
+            stroke-dashoffset: 0; 
+            filter: drop-shadow(0 0 5px var(--pulse-color)); 
+        }
+        #main-content { margin-top: 180px; width: 100%; display: flex; justify-content: center; margin-bottom: 50px;}
+        .hero-card { 
+            background: var(--card-bg); 
+            padding: 4rem; 
+            border-radius: 40px; 
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5); 
+            max-width: 850px; width: 90%; text-align: center; 
+            border: 1px solid rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        h1 { color: #ffffff; font-size: 2.8rem; margin: 0; font-weight: 900; }
+        p { color: #94a3b8; font-size: 1.2rem; margin-top: 10px; }
+
+        .about-text {
+            text-align: left; margin-top: 40px; color: #cbd5e1; line-height: 1.8; font-size: 1.1rem;
+        }
+
+        b { color: var(--pulse-color); text-shadow: 0 0 10px rgba(46, 204, 113, 0.3); }
+        .hero-card::before {
+            content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+            width: 40%; height: 2px; background: linear-gradient(90deg, transparent, var(--pulse-color), transparent);
+        }
+    </style>
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo-wrapper">
+                <span class="logo-text">MEDITECH</span>
+                <svg class="pulse-svg" viewBox="0 0 300 80">
+                    <path class="pulse-line" d="M0,40 L60,40 L72,15 L87,65 L102,40 L240,40" />
+                </svg>
+            </div>
+            <ul class="nav-links">
+                <li>
+                    <a href="index.html">Tools</a>
+                    <svg class="draw-box" viewBox="0 0 100 40" preserveAspectRatio="none">
+                        <rect x="2" y="2" width="96" height="36" rx="8" />
+                    </svg>
+                </li>
+                <li>
+                    <a href="#">About Us</a>
+                    <svg class="draw-box" viewBox="0 0 100 40" preserveAspectRatio="none">
+                        <rect x="2" y="2" width="96" height="36" rx="8" />
+                    </svg>
+                </li>
+                <li>
+                    <a href="contact.html">Contact Us</a>
+                    <svg class="draw-box" viewBox="0 0 100 40" preserveAspectRatio="none">
+                        <rect x="2" y="2" width="96" height="36" rx="8" />
+                    </svg>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div id="main-content">
+        <div class="hero-card">
+            <h1>About Our Systems</h1>
+            <p>Advanced AI Architecture for Patient Advocacy.</p>
+            
+            <div class="about-text">
+                Meditech is a next-generation healthcare platform designed to strip away the complexity of medical documentation. By combining Google Gemini's multimodal vision with real-time pharmaceutical grounding, we provide a double-layered defense for patients: 
+                <br><br>
+                <b>1. Prescription Decoding:</b> Instant conversion of handwritten notes into digital logs.
+                <br>
+                <b>2. Financial Auditing:</b> Verifying that hospital billing matches insurance policy room-rent limits to prevent claim rejections.
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

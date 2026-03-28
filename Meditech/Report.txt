@@ -1,0 +1,23 @@
+The landscape of healthcare in India, which serves over 1.4 billion people, remains notoriously confused, exorbitantly expensive, and labyrinthine to navigate, leaving patients vulnerable to misinterpretation of prescriptions, rampant overpayment for essential medicines, and opaque insurance claim uncertainties that result in frequent denials and financial distress.
+
+The challenges faced by the average Indian consumer are as follows:
+
+Lack of medical literacy: While India's general literacy rate is projected to be around 77.7% by 2025, health-specific literacy is significantly lower. Estimates suggest that only about 20% of the population has a high level of health literacy, leading to poor preventive care and late-stage hospitalizations.
+
+Overpaying for medicines: India witnessed a 14% medical inflation rate in 2024, the highest in Asia. This means medicine and treatment costs are rising nearly three times faster than general consumer prices. Most Indian families spend about ₹2,500 to ₹4,000 monthly just on chronic medications like diabetes.
+
+Complex insurance policies: While over 50 crore lives are covered, largely through government schemes like Ayushman Bharat, only 10.3% of the business comes from individual/retail policies. The complexity of fine print and jargon remains a massive barrier for the middle class, leading to a transparency deficit.
+
+The context: While some top-tier insurers boast high settlement ratios, the repudiation—or rejection—rates for health claims at several major private players range between 15% and 19.1%. This high chance of a fight at the hospital desk keeps many from trusting insurance.
+
+Unexpected financial burden: Despite government efforts, out-of-pocket expenditure (OOPE) still accounts for roughly 39.4% to 62.2% of total health spending, depending on the state. About 23% of Indian families are forced to borrow money or sell assets to cover hospital bills, often pushing them below the poverty line.
+
+Prescriptions are hard to understand: Not understanding the prescribed dosage or frequency leads to sub-optimal treatment outcomes. This confusion increases dependence on pharmacists, who may not always provide complete guidance.
+
+To tackle these pervasive challenges head-on, we engineered an AI-powered platform that revolutionizes medical literacy and enforces unprecedented financial transparency.
+
+Our flagship tool, Prescription Decoder, leverages advanced AI to accurately interpret even the most illegible handwritten prescriptions, breaks down each medicine into plain, accessible language with potential side effects and alternatives, and aggregates real-time prices from trusted pharmacies nationwide, enabling users to secure the best deals and avoid up to 30% to 50% markups commonly observed in retail.
+
+Our complementary tool, Policy Guard, rigorously scrutinizes insurance policies against hospital bills using natural language processing to flag non-covered charges, predict rejection risks with high precision, and generate actionable appeal strategies, preventing costly surprises proactively.
+
+United, these tools solve the basic healthcare problems of the average Indian.
